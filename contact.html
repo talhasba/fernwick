@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us | Town of Fernwick Council</title>
+  <meta name="description" content="Get in touch with Fernwick Town Council: opening hours, phone numbers and answers to common questions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/layers.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232f6b3f'/%3E%3Cpath d='M16 25C10 20 9 12 16 6c7 6 6 14 0 19z' fill='%23fff'/%3E%3C/svg%3E">
+  <script src="assets/scenes.js" defer></script>
+  <script src="assets/fernwick.js" defer></script>
+  <script src="assets/sound.js" defer></script>
+</head>
+<body data-page="contact" id="top">
+<main>
+
+  <section class="page-hero">
+    <div class="wrap page-hero-grid">
+      <div>
+        <p class="viewers-line"><span class="pulse"></span><span class="viewers">3 people are viewing this page</span></p>
+        <p class="eyebrow" data-v6="We&rsquo;ll contact you">Contact</p>
+        <h1 data-v5="Get in touch" data-v8="We are already in touch" data-v12="We are touching the glass">Contact the council</h1>
+        <p class="lead"
+           data-v4="Questions about bins, parking, planning or events? The Town Hall team is happy to help. We&rsquo;re always happy to help. We&rsquo;re always here."
+           data-v7="You don&rsquo;t need to contact us. We can see you from here."
+           data-v12="You can talk to us in the little window in the corner. We are always typing.">Questions about bins, parking, planning or events? The Town Hall team is happy to help.</p>
+      </div>
+      <div class="scene" data-scene="townhall"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:24px">
+    <div class="wrap contact-grid">
+      <div class="side">
+        <div class="card">
+          <h3>Town Hall</h3>
+          <p>1 Market Square<br>Fernwick FW1 2AB</p>
+          <p style="margin:0">Phone: 01632 960 100<br>
+            <span data-v6="Out of hours: we will call you">Out of hours: 01632 960 199</span></p>
+        </div>
+        <div class="card">
+          <h3 data-v7="Hours (approximate)">Opening hours</h3>
+          <ul class="hours">
+            <li><span>Monday &ndash; Thursday</span><span>9am &ndash; 5pm</span></li>
+            <li><span>Friday</span><span>9am &ndash; 4:30pm</span></li>
+            <li><span>Saturday</span><span data-v5="Closed (lights on)">Closed</span></li>
+            <li><span>Sunday</span><span data-v6="Closed (doors open)">Closed</span></li>
+            <li data-min="6"><span>Thursday (the other one)</span><span>Always</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 style="font-size:1.6rem" data-v6="Send us a message (we&rsquo;ll reply in person)">Send us a message</h2>
+        <p class="small" data-v5="We aim to reply within 3 working days. We read everything twice." data-v8="We have already read it.">We aim to reply within 3 working days.</p>
+        <form class="contact-form fake-form" novalidate
+              data-r0="Thanks for getting in touch! We aim to reply within 3 working days."
+              data-r4="Thank you. Someone will be round shortly."
+              data-r8="We already knew."
+              data-r12="We heard you the first time. We heard you before you typed it.">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="off" placeholder="e.g. Sam Taylor"
+                 data-p5="We&rsquo;ll remember it" data-p8="You don&rsquo;t need to tell us">
+          <label for="f-email" data-v7="How to reach you (optional; we know the way)">Email address</label>
+          <input id="f-email" name="email" type="email" autocomplete="off" placeholder="you@example.com"
+                 data-p6="or just leave a window open">
+          <label for="f-topic">Topic</label>
+          <select id="f-topic" name="topic">
+            <option>Bins &amp; recycling</option>
+            <option>Parking &amp; permits</option>
+            <option>Events</option>
+            <option>Something else</option>
+          </select>
+          <label for="f-msg">Message</label>
+          <textarea id="f-msg" name="message" rows="5" placeholder="How can we help?"
+                    data-p4="How can we help you settle in?" data-p7="Tell us why you want to leave. We&rsquo;re listening."></textarea>
+          <button class="btn" type="submit" data-v6="Send (they&rsquo;re waiting)">Send message</button>
+          <p class="form-result" hidden></p>
+        </form>
+        <p class="small" style="margin:14px 0 0">This is a demo form &mdash; nothing you type is sent or stored.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="report" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Report it</p><h2 data-v9="Report something you saw">Report a problem</h2></div><p data-v7="Reports are dealt with quickly. Usually before you make them.">Most reports are dealt with within 5 working days.</p></div>
+      <div class="report-grid">
+        <button type="button" data-report="pothole">Pothole</button>
+        <button type="button" data-report="streetlight" data-v8="Streetlight (pointing at you)">Broken streetlight</button>
+        <button type="button" data-report="fly-tipping">Fly-tipping</button>
+        <button type="button" data-report="graffiti" data-v7="Graffiti (it says your name)">Graffiti</button>
+        <button type="button" data-report="noise" data-v9="Singing from the lake">Noise complaint</button>
+        <button type="button" data-report="window" data-min="5">Someone at my window</button>
+        <button type="button" data-report="figure" data-min="8">Figure on the hill</button>
+        <button type="button" data-report="lake" data-min="11">Something in the lake</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap two-col">
+      <div>
+        <p class="eyebrow">Directory</p>
+        <h2>Council departments</h2>
+        <div class="table-scroll">
+          <table class="weekly">
+            <thead><tr><th>Department</th><th>Phone</th><th>Email</th></tr></thead>
+            <tbody>
+              <tr><td>Council Tax</td><td>01632 960 110</td><td>tax@fernwick.example</td></tr>
+              <tr><td>Planning</td><td>01632 960 120</td><td>planning@fernwick.example</td></tr>
+              <tr><td>Events</td><td>01632 960 130</td><td data-v8="(we will find you)">events@fernwick.example</td></tr>
+              <tr><td>Highways</td><td>01632 960 140</td><td data-v6="in@fernwick.example">roads@fernwick.example</td></tr>
+              <tr><td>Parks</td><td>01632 960 150</td><td>parks@fernwick.example</td></tr>
+              <tr data-min="6"><td>Lake Services</td><td>&mdash;</td><td>we&rsquo;ll come to you</td></tr>
+              <tr data-min="11"><td>Below</td><td>dial 0 and wait</td><td>just look down</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <aside class="side">
+        <div class="card">
+          <p class="eyebrow">Lost property</p>
+          <ul class="lost">
+            <li><span>Black umbrella</span><span>Fern Arms</span></li>
+            <li><span>Child&rsquo;s red glove</span><span>Library</span></li>
+            <li><span data-v7="Keys (they fit your door)">Keys on a mill-wheel keyring</span><span>Town Hall</span></li>
+            <li data-min="4"><span>A lantern, still lit</span><span>The jetty</span></li>
+            <li data-min="7"><span>Someone&rsquo;s shadow (adult)</span><span>Hollow Woods</span></li>
+            <li data-min="10"><span>Your way home</span><span>Unclaimed</span></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="faq" class="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Help</p><h2 data-v10="Frequently asked questions (and answers you won&rsquo;t like)">Frequently asked questions</h2></div></div>
+      <details>
+        <summary>When are bins collected?</summary>
+        <p data-v5="Every Tuesday morning. Please have bins out by 7am. Do not look inside the bins after collection."
+           data-v8="Tuesday. And Thursday. On Thursday we collect what didn&rsquo;t fit in the bins.">Every Tuesday morning. Please have bins at the kerb by 7am. Recycling is collected on alternate weeks.</p>
+      </details>
+      <details>
+        <summary>How do I get a parking permit?</summary>
+        <p data-v6="Apply at the Town Hall. You will not need proof of address. We know where you live.">Apply in person at the Town Hall with proof of address. Resident permits cost &pound;40 per year.</p>
+      </details>
+      <details>
+        <summary>Can I swim in the lake?</summary>
+        <p data-v6="Yes, between May and September. Always swim back towards the shore you came from." data-v10="Yes. Many of us never got out. We are very happy down here.">Yes, at the marked beach between May and September. There is no lifeguard, so please swim with a friend.</p>
+      </details>
+      <details>
+        <summary>Where is the nearest hospital?</summary>
+        <p data-v7="Ashby General, 14 miles away. Nobody from Fernwick has ever needed it.">Ashby General Hospital, 14 miles away. There is a GP surgery on Church Lane.</p>
+      </details>
+      <details>
+        <summary>Is there free Wi-Fi in town?</summary>
+        <p data-v8="Yes. The network is called &ldquo;Fernwick-Public&rdquo;. It connects to you, not the other way around.">Yes, the free &ldquo;Fernwick-Public&rdquo; network covers Market Square and Main Street.</p>
+      </details>
+      <details>
+        <summary data-v7="Who is on the hill?">Who do I contact about the footpaths?</summary>
+        <p data-v7="Nobody is on the hill. If you see somebody on the hill, they are a resident, and residents are allowed to stand wherever they like.">Contact the Parks &amp; Green Spaces team at the Town Hall. Report fallen trees on 01632 960 150.</p>
+      </details>
+      <details data-min="3">
+        <summary>How do I move away from Fernwick?</summary>
+        <p data-v6="Nobody has asked that before. Why would you ask that?"
+           data-v9="If you really must, you can <a href='index.html?reset'>leave</a>. We will keep your house exactly as it is."
+           data-v13="You can try. <a href='index.html?reset'>Leave</a>. We will be here when you come back. You always come back.">We&rsquo;re not sure what you mean.</p>
+      </details>
+      <details data-min="6">
+        <summary>Is Fernwick on the map?</summary>
+        <p data-v11="Fernwick is on every map. Fernwick (Below) is on the back of every map.">Fernwick is on every map, if you look closely enough at the valley. Try it now. Look closely. Closer.</p>
+      </details>
+      <details data-min="10">
+        <summary>What is below the lake?</summary>
+        <p data-v12="Home. <a href='below.html'>Come and see.</a>">Please do not ask that question at the Town Hall.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
