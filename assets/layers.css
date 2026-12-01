@@ -156,7 +156,6 @@
 @keyframes dots { 50% { opacity: .2; transform: translateY(-2px); } }
 .chat-form { display: flex; gap: 8px; padding: 10px; border-top: 1px solid var(--line); }
 .chat-form input { flex: 1; min-width: 0; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font: inherit; background: var(--surface); color: var(--ink); }
-.chat-note { margin: 0; padding: 0 12px 10px; font-size: .72rem; color: var(--ink-soft); }
 .chat-dark .chat-head, .chat-dark .chat-launch { background: #111; }
 .chat-dark .msg.bot { background: #111; color: #e7dfc9; border-color: #222; }
 .w8 .msg.me { color: #111; }

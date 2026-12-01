@@ -585,8 +585,7 @@
         `<div class="chat-panel" hidden role="dialog" aria-label="Chat">` +
         `<div class="chat-head"><span class="chat-avatar">F</span><div><strong class="chat-name"></strong><small class="chat-role"></small></div><button class="chat-close" aria-label="Close chat">&times;</button></div>` +
         `<div class="chat-log" aria-live="polite"></div>` +
-        `<form class="chat-form"><input type="text" autocomplete="off" aria-label="Message" placeholder="Ask about bins, parking, events…"><button class="btn btn-small" type="submit">Send</button></form>` +
-        `<p class="chat-note">Demo assistant &mdash; messages aren&rsquo;t sent or saved.</p></div>`;
+        `<form class="chat-form"><input type="text" autocomplete="off" aria-label="Message" placeholder="Ask about bins, parking, events…"><button class="btn btn-small" type="submit">Send</button></form></div>`;
       document.body.append(box);
       panel = box.querySelector('.chat-panel');
       log = box.querySelector('.chat-log');
@@ -661,10 +660,16 @@
       [12, 'Have you been Below yet? We’ve put it in the menu for you.'],
       [14, 'We can see you reading this. You read slower than the others did.'],
     ];
+    // once night has fallen (level 8), a while after the greeting, the town says this — once ever
+    const BIRTHDAY = 'The town wishes you a happy birthday. The town remembers. The town remembers everyone’s birthday.';
+    let birthdayTimer = null;
     function greet() {
       let g = null;
       for (const [lv, text] of GREETS) if (L >= lv) g = [lv, text];
       if (g && once('greet' + g[0])) say(g[1], true);
+      if (L >= 8 && !S.said.birthday && !birthdayTimer) {
+        birthdayTimer = setTimeout(() => { if (once('birthday')) say(BIRTHDAY, true); }, 15000);
+      }
     }
     function levelUp() { head(); if (box) greet(); }
 
